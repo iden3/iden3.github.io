@@ -40,6 +40,7 @@ nav:
     - Display method: "w3c/display-method/overview.md"
     - Proofs:
         - BJJSignature2021: "w3c/proofs/bjj.md"
+        - JJSignature2026: "w3c/proofs/jj.md"
         - Iden3SparseMerkleTreeProof: "w3c/proofs/smt.md"
   - Protocol:
     - Media-types: "media-types/overview.md"
